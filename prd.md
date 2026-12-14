@@ -1,13 +1,13 @@
 ---
 prdId: PRD-2026-SXH-WORKSHOP-001
 type: prd
-title: 上海电信企业级高可用智能客服 Agent
+title: 方正证券企业级高可用智能客服 Agent
 author: AI 全流程实战落地工作坊教学组
-reviewers: [上海电信培训项目负责人, 助教/评审团队]
+reviewers: [方正证券培训项目负责人, 助教/评审团队]
 status: 待分组认领
 priority: P0
-created_at: 2026-11-13
-expected_release: 2026-11-13（培训当日，开题后 3 小时内完成现场演示）
+created_at: 2026-12-16
+expected_release: 2026-12-16（培训当日，开题后 3 小时内完成现场演示）
 related: [templates/spec.template.md, templates/plan.template.md, templates/tasks.template.md, templates/eval.template.md, templates/learnings.template.md]
 
 # 与附件示例一致：本文件只给「业务要建什么、为什么建、验收线在哪」，
@@ -17,7 +17,7 @@ related: [templates/spec.template.md, templates/plan.template.md, templates/task
 ---
 
 <!-- ──────────────────────────────────────────────────────────────
-  prd.md ｜ 上海电信企业级高可用智能客服 Agent（培训实战需求）
+  prd.md ｜ 方正证券企业级高可用智能客服 Agent（培训实战需求）
 
   为什么是这份文件      这是一次分组实战：学员要把 AI Coding / SDD
         方法论，在一个"看得见、验得了"的题目上跑通一次完整闭环——
@@ -46,13 +46,13 @@ related: [templates/spec.template.md, templates/plan.template.md, templates/task
         供下次需求开发复用。完整流程说明见本文件 §5。
 ────────────────────────────────────────────────────────────── -->
 
-# PRD-2026-SXH-WORKSHOP-001｜上海电信企业级高可用智能客服 Agent
+# PRD-2026-SXH-WORKSHOP-001｜方正证券企业级高可用智能客服 Agent
 
-> 提出：AI 全流程实战落地工作坊教学组　场景：上海电信 AI 全流程实战落地工作坊　用时：约 3 小时分组实战
+> 提出：AI 全流程实战落地工作坊教学组　场景：方正证券 AI 全流程实战落地工作坊　用时：约 3 小时分组实战
 
 ## 1. 背景
 
-本次分组实战：每组用 AI 编码工具，从一份 PRD 出发，独立完成一个**上海电信企业级高可用智能客服 Agent**的需求理解、架构设计与实现，并现场演示。
+本次分组实战：每组用 AI 编码工具，从一份 PRD 出发，独立完成一个**方正证券企业级高可用智能客服 Agent**的需求理解、架构设计与实现，并现场演示。
 
 选客服场景的原因：
 
